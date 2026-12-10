@@ -2104,7 +2104,11 @@
           "retry_requested_for_attempt": 1
         },
         "raspberry-pi-5": {
-          "dispatched": true
+          "dispatched": true,
+          "run_id": 48471321501,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 1
         },
         "orangepi5-plus": {
           "dispatched": true
