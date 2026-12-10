@@ -2108,7 +2108,8 @@
           "run_id": 48471321501,
           "status": "completed",
           "conclusion": "failure",
-          "run_attempt": 1
+          "run_attempt": 1,
+          "retry_requested_for_attempt": 1
         },
         "orangepi5-plus": {
           "dispatched": true
