@@ -2155,7 +2155,8 @@
           "run_id": 48763913303,
           "status": "completed",
           "conclusion": "failure",
-          "run_attempt": 1
+          "run_attempt": 1,
+          "retry_requested_for_attempt": 1
         }
       },
       "vyos_commit": "bb7236d4f2e047a1992fe7a007bed2dcbe134a3d",
