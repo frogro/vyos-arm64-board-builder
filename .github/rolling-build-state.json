@@ -2201,6 +2201,12 @@
       "vyos_commit": "ebebed4564acc01f50c7d2f172e6985ed27a23ec",
       "kernel_version": "6.18.67",
       "kernel_release": "6.18.67-1-vyos"
+    },
+    "2026.12.14-0021-rolling": {
+      "boards": {},
+      "vyos_commit": "6d73772d9bcf4cc54a9092cbd53205354641cc9b",
+      "kernel_version": "6.18.67",
+      "kernel_release": "6.18.67-1-vyos"
     }
   }
 }
