@@ -2226,7 +2226,11 @@
           "run_attempt": 1
         },
         "orangepi5-plus": {
-          "dispatched": true
+          "dispatched": true,
+          "run_id": 49311083169,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 1
         }
       },
       "vyos_commit": "6d73772d9bcf4cc54a9092cbd53205354641cc9b",
