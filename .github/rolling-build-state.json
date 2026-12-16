@@ -2269,7 +2269,7 @@
           "status": "completed",
           "conclusion": "failure",
           "run_attempt": 2,
-          "retry_requested_for_attempt": 1
+          "retry_requested_for_attempt": 2
         }
       },
       "vyos_commit": "c553ece590df0837eb25c9ff862bd1864afb08c0",
