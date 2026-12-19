@@ -2280,6 +2280,9 @@
       "boards": {
         "radxa-e52c": {
           "dispatched": true
+        },
+        "rock-5b": {
+          "dispatched": true
         }
       },
       "vyos_commit": "bf73ac884cee60ae5ac6aade30a2c1cf329037b2",
