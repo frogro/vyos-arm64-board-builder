@@ -2433,7 +2433,11 @@
       "kernel_release": "6.18.68-1-vyos"
     },
     "2026.12.23-0014-rolling": {
-      "boards": {},
+      "boards": {
+        "radxa-e52c": {
+          "dispatched": true
+        }
+      },
       "vyos_commit": "a8e2a83f8b5961cd3bef9543737688e18f452cf8",
       "kernel_version": "6.18.70",
       "kernel_release": "6.18.70-1-vyos"
