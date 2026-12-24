@@ -2502,7 +2502,8 @@
           "run_id": 51551259904,
           "status": "completed",
           "conclusion": "failure",
-          "run_attempt": 1
+          "run_attempt": 1,
+          "retry_requested_for_attempt": 1
         }
       },
       "vyos_commit": "3ba8b0caf7b9b2f7ca8b35d16d6f87eba6dac7b8",
