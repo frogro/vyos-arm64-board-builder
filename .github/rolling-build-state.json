@@ -2517,7 +2517,8 @@
           "run_id": 52704525771,
           "status": "completed",
           "conclusion": "failure",
-          "run_attempt": 1
+          "run_attempt": 1,
+          "retry_requested_for_attempt": 1
         },
         "rock-5b": {
           "dispatched": true
