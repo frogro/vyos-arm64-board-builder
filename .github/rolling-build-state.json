@@ -2520,6 +2520,9 @@
         },
         "raspberry-pi-5": {
           "dispatched": true
+        },
+        "orangepi5-plus": {
+          "dispatched": true
         }
       },
       "vyos_commit": "a25e1fed462e9cefa78d578c390c883a8e6b6a30",
