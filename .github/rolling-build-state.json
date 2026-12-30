@@ -2537,7 +2537,11 @@
           "retry_requested_for_attempt": 1
         },
         "orangepi5-plus": {
-          "dispatched": true
+          "dispatched": true,
+          "run_id": 52704543335,
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 1
         }
       },
       "vyos_commit": "a25e1fed462e9cefa78d578c390c883a8e6b6a30",
