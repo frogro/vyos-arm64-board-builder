@@ -2564,7 +2564,8 @@
           "run_id": 52941252213,
           "status": "completed",
           "conclusion": "failure",
-          "run_attempt": 1
+          "run_attempt": 1,
+          "retry_requested_for_attempt": 1
         },
         "raspberry-pi-5": {
           "dispatched": true
