@@ -2595,6 +2595,9 @@
         },
         "rock-5b": {
           "dispatched": true
+        },
+        "raspberry-pi-5": {
+          "dispatched": true
         }
       },
       "vyos_commit": "7a551524007af040f02685ba6770f2074cf1aa39",
